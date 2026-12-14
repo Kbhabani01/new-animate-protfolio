@@ -1,0 +1,232 @@
+import type { ProjectItem, SocialItem, AudioTrackInfo } from '../types';
+
+export const PERSONAL_INFO = {
+  name: "Bhabani Shankar Chaudhury",
+  shortName: "Bhabani",
+  title: "Product Designer, Animator & Full-Stack Builder",
+  location: "Bhubaneswar, Odisha, India",
+  origin: "Udala, Mayurbhanj, Odisha",
+  education: "B.Tech Computer Science & Engineering, GITA Autonomous College (Class of 2027)",
+  email: "bhabanishankarchaudhary@gmail.com",
+  phone: "+91 90789 37081",
+  linkedin: "https://linkedin.com/in/bhabanishankar-chaudhury",
+  linkedinDisplay: "linkedin.com/in/bhabanishankar-chaudhury",
+  github: "https://github.com/Kbhabani01",
+  githubDisplay: "github.com/Kbhabani01",
+  resume: "/resume.pdf",
+  status: "Open for work",
+  statusSubtext: "Available for Product Design & Engineering roles / Sprints",
+  audioPrompt: "Turn your sound on. This tape talks.",
+};
+
+/** Public media currently shipped with the production build. Missing optional media uses the illustrated fallback. */
+export const AVAILABLE_IMAGE_PATHS = new Set([
+  "/images/project-03-slayer-cinema.png",
+  "/images/project-05-ekatraa-user.png",
+  "/images/project-06-ekatraa-vendor.png",
+  "/images/project-07-atithi.png",
+]);
+
+export const AUDIO_TRACKS: AudioTrackInfo[] = [
+  {
+    id: "intro",
+    tapeNumber: "SIDE A",
+    title: "Side A – Introduction & Welcome",
+    subtitle: "A personal audio intro from Bhabani",
+    src: "/audio/intro-narration.mp3",
+    durationSeconds: 42,
+    durationString: "00:42",
+  },
+  {
+    id: "tape-01",
+    tapeNumber: "TAPE 01",
+    title: "Track 01 – Engineering at NALCO",
+    subtitle: "Complaint Management System case study story",
+    src: "/audio/tape-track-01.mp3",
+    durationSeconds: 65,
+    durationString: "01:05",
+  },
+  {
+    id: "tape-02",
+    tapeNumber: "TAPE 02",
+    title: "Track 02 – Blood Disease AI System",
+    subtitle: "Diagnostic pipelines & human-centered UI design",
+    src: "/audio/tape-track-02.mp3",
+    durationSeconds: 78,
+    durationString: "01:18",
+  },
+  {
+    id: "tape-03",
+    tapeNumber: "TAPE 03",
+    title: "Track 03 – Movie Theater UI/UX & Motion",
+    subtitle: "Figma kinetic seat reservation & ticketing flow",
+    src: "/audio/tape-track-03.mp3",
+    durationSeconds: 54,
+    durationString: "00:54",
+  },
+  {
+    id: "tape-04",
+    tapeNumber: "TAPE 04",
+    title: "Track 04 – Real-World AI at Sahnar",
+    subtitle: "Production datasets, ML pipelines & engineering",
+    src: "/audio/tape-track-04.mp3",
+    durationSeconds: 60,
+    durationString: "01:00",
+  },
+];
+
+export const AUDIO_SFX = {
+  click: "/audio/sfx-click.mp3",
+  rewind: "/audio/sfx-rewind.mp3",
+};
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: "nalco-complaint",
+    tapeNumber: "Tape 01",
+    category: "Full-Stack Product Engineering",
+    title: "National Aluminium Company Limited (NALCO)",
+    subtitle: "Smart Complaint Management System",
+    role: "Full-Stack Developer & UI Architect",
+    organization: "NALCO Smelter & Power Complex",
+    period: "2024",
+    location: "Anugul, Odisha",
+    story: "Built a production-grade, real-time Complaint Management System in Anugul, Odisha to replace legacy paper slips and phone bottlenecks with automated tracking workflows, role-based access, and an intuitive supervisor dashboard. Engineered with responsive REST APIs, instant status dispatch, and audit logging.",
+    techCraft: ["React.js", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT Auth", "REST APIs"],
+    liveLink: "https://smart-complain-management-system-fr-peach.vercel.app/",
+    githubLink: "https://github.com/Kbhabani01",
+    previewType: "nalco",
+    image: "/images/project-01-nalco.webp",
+    audioTrack: "/audio/tape-track-01.mp3",
+    durationString: "01:05",
+    durationSeconds: 65,
+    highlightMetric: "Zero manual ticket loss across testing units",
+    sideNote: "Replaced 3 fragmented physical registers with a unified 1-click status dashboard.",
+  },
+  {
+    id: "blood-disease-ai",
+    tapeNumber: "Tape 02",
+    category: "Applied AI & Interface Design",
+    title: "Blood Disease Identification & Prescription Support",
+    subtitle: "Clinical Diagnostic Pipeline & Human-Centered UI",
+    role: "ML Engineer & Frontend Architect",
+    organization: "Research & Healthcare AI Lab",
+    period: "2024",
+    location: "Bhubaneswar, Odisha",
+    story: "Engineered an applied Python Machine Learning diagnostic pipeline paired with an empathetic, high-contrast healthcare frontend that analyzes patient blood test parameters (CBC, platelet counts, hemoglobin variance) to predict conditions and suggest evidence-based baseline prescription support for clinical review.",
+    techCraft: ["Python", "Scikit-Learn", "FastAPI / Flask", "React", "Tailwind CSS", "Medical UI"],
+    githubLink: "https://github.com/Kbhabani01",
+    previewType: "blood",
+    image: "/images/project-02-blood-ai.webp",
+    audioTrack: "/audio/tape-track-02.mp3",
+    durationString: "01:18",
+    durationSeconds: 78,
+    highlightMetric: "High predictive accuracy on validation test splits",
+    sideNote: "Designed with empathetic color scales to minimize clinical alert fatigue.",
+  },
+  {
+    id: "cinema-ux",
+    tapeNumber: "Tape 03",
+    category: "Product Design & Motion Prototyping",
+    title: "Movie Theater Booking App",
+    subtitle: "Kinetic Cinema Discovery & Seat Selection Case Study",
+    role: "Lead UI/UX Designer & Motion Prototyper",
+    organization: "Personal Product Study",
+    period: "2024",
+    location: "Figma & Motion Lab",
+    story: "Designed an end-to-end cinema reservation experience in Figma—from immersive poster exploration and interactive spatial seat-map selection to frictionless checkout and animated pass generation. Focused on 60fps micro-interactions that make buying tickets feel like the start of the movie itself.",
+    techCraft: ["Figma", "Motion Prototyping", "Spatial Seat Maps", "Micro-Interactions", "Design System"],
+    prototypeLink: "https://lnkd.in/gVtRdpXm",
+    image: "/images/project-03-slayer-cinema.png",
+    audioTrack: "/audio/tape-track-03.mp3",
+    durationString: "00:54",
+    durationSeconds: 54,
+    highlightMetric: "End-to-end interactive Figma prototype with animated passes",
+    sideNote: "Cover artwork supplied for this case study.",
+  },
+  {
+    id: "sahnar-ai",
+    tapeNumber: "Tape 04",
+    category: "Real-World AI Pipelines",
+    title: "AI/ML Engineering Internship",
+    subtitle: "Sahnar Technologies Pvt. Ltd.",
+    role: "AI/ML Intern",
+    organization: "Sahnar Technologies Pvt. Ltd.",
+    period: "May 2025 – Aug 2025",
+    location: "Bhubaneswar, Odisha",
+    story: "Spearheaded data preprocessing pipelines and trained production-ready Machine Learning models on messy real-world datasets in Bhubaneswar, building reliable evaluation harnesses and bridging raw model outputs with usable software interfaces.",
+    techCraft: ["Python", "Pandas & NumPy", "Supervised Learning", "Model Evaluation", "ETL Pipelines"],
+    githubLink: "https://github.com/Kbhabani01",
+    image: "/images/project-04-sahnar.webp",
+    audioTrack: "/audio/tape-track-04.mp3",
+    durationString: "01:00",
+    durationSeconds: 60,
+    highlightMetric: "Production ETL pipelines deployed for model training",
+    sideNote: "Automated cleaning routines that cut feature preparation latency.",
+  },
+  {
+    id: "ekatraa-user", tapeNumber: "Tape 05", category: "Product Design · Mobile UX", title: "Ekatraa User App", subtitle: "Celebration discovery, booking & guest journeys", role: "UI/UX Designer", organization: "Ekatraa", period: "2024", location: "Bhubaneswar, Odisha", story: "A mobile experience for discovering and booking celebration services. The work explores event discovery, host setup, venue selection, payment flows and a clearer order tracker.", techCraft: ["Figma", "Mobile UX", "Information Architecture", "Prototype"], previewType: "ekatraa-user", image: "/images/project-05-ekatraa-user.png", audioTrack: "/audio/tape-track-01.mp3", durationString: "01:05", durationSeconds: 65, overview: "A structured celebration booking journey that helps people move from inspiration to a confident reservation.", problem: "The journey spans discovery, venue, services and payment, so the interface must keep the next decision obvious.", decisions: ["Grouped the journey into discover, plan and pay moments.", "Made event details and payment status visible where users return most.", "Used progressive disclosure to keep the first screen calm."], journey: ["Discover a celebration", "Choose date & venue", "Select services", "Review & pay"], learnings: "Designing a large booking flow meant treating information architecture as part of the product experience, not a handoff artifact.", sideNote: "Cover artwork supplied for this case study.",
+  },
+  {
+    id: "ekatraa-vendor", tapeNumber: "Tape 06", category: "Product Design · Service Operations", title: "Ekatraa Vendor App", subtitle: "A clearer toolkit for celebration businesses", role: "UI/UX Designer", organization: "Ekatraa", period: "2024", location: "Bhubaneswar, Odisha", story: "A vendor-side experience for managing services, packages, profiles, requests and payments. The study focuses on making operational work legible without hiding important details.", techCraft: ["Figma", "Service Design", "Dashboard UX", "User Flows"], previewType: "ekatraa-vendor", image: "/images/project-06-ekatraa-vendor.png", audioTrack: "/audio/tape-track-02.mp3", durationString: "01:18", durationSeconds: 78, overview: "A vendor workspace that turns a scattered set of operational tasks into a sequence of manageable decisions.", problem: "Vendors need to update offerings and respond to requests quickly, often from a phone and under time pressure.", decisions: ["Separated setup tasks from day-to-day requests.", "Kept package information scannable with predictable cards.", "Made payment and reminder states explicit."], journey: ["Set up profile", "Publish packages", "Receive request", "Confirm payment"], learnings: "The best dashboard is often a well-edited sequence: fewer competing actions, clearer status language and strong defaults.", sideNote: "Cover artwork supplied for this case study.",
+  },
+  {
+    id: "atithi-ekatraa", tapeNumber: "Tape 07", category: "Brand Experience · Event Discovery", title: "Atithi by Ekatraa", subtitle: "A warmer way to explore celebrations", role: "UI/UX Designer", organization: "Ekatraa", period: "2024", location: "Odisha, India", story: "A celebration discovery concept shaped around atmosphere, service context and a more editorial browsing experience for people planning meaningful events.", techCraft: ["Figma", "Visual Design", "Content Strategy", "Responsive UI"], previewType: "atithi", image: "/images/project-07-atithi.png", audioTrack: "/audio/tape-track-03.mp3", durationString: "00:54", durationSeconds: 54, overview: "A brand-led interface where the visual language carries as much of the invitation as the information.", problem: "Celebration products can feel transactional when the interface removes the emotion from the occasion.", decisions: ["Led with imagery and occasion-first language.", "Used editorial sections to create a sense of place.", "Balanced exploration with clear conversion points."], journey: ["Browse an occasion", "Explore a service", "View the details", "Start planning"], learnings: "Atmosphere is a UX material: it helps people understand what a product promises before they read every label.", sideNote: "Cover artwork supplied for this case study.",
+  },
+];
+
+export const SOCIAL_EXPERIMENTS: SocialItem[] = [
+  {
+    id: "exp-01",
+    title: "Kinetic Ticket Carousel",
+    category: "Micro-Interaction / UI Study",
+    date: "Autumn 2024",
+    description: "Fluid spring-loaded 3D card deck for mobile cinema apps with dynamic depth and physics dampening.",
+    image: "/images/social-01.webp",
+    tags: ["Framer Motion", "Figma", "Spring Physics"],
+    rotationClass: "-rotate-2 hover:rotate-0",
+  },
+  {
+    id: "exp-02",
+    title: "Smart Complaint Dashboard",
+    category: "Product System / Full Stack",
+    date: "Late 2024",
+    description: "Live queue visualization for factory complaints at NALCO with instant audio-tactile notifications.",
+    image: "/images/social-02.webp",
+    tags: ["React", "MERN", "Real-Time"],
+    rotationClass: "rotate-2 hover:rotate-0",
+  },
+  {
+    id: "exp-03",
+    title: "AI Feature Extraction Grid",
+    category: "Data Lab / Experimental",
+    date: "Early 2025",
+    description: "Interactive visualizer converting high-dimensional patient blood metrics into intuitive color gradients.",
+    image: "/images/social-03.webp",
+    tags: ["Python", "Canvas", "Data Viz"],
+    rotationClass: "-rotate-1 hover:rotate-0",
+  },
+];
+
+export const ABOUT_NARRATIVE = [
+  "Some people separate design from engineering. To me, they're two sides of the same tape.",
+  "Growing up in Udala and building my craft in Bhubaneswar (B.Tech CS at GITA, Class of 2027), I started with logic—Java, Python, C, and data structures—before realizing that the best logic still falls flat if the interface doesn't feel alive.",
+  "From building enterprise complaint workflows at NALCO and training ML models at Sahnar Technologies to choreographing seat-selection flows in Figma, I care about the whole journey: clean APIs underneath, tactile motion on top.",
+  "Whether it's a 60fps micro-interaction or a scalable MERN backend, I build products that people actually enjoy touching."
+];
+
+export const BEYOND_SHOWCASE = {
+  headlinePre: "yes, code feels better when it ",
+  headlineItalic: "moves",
+  microTop: "Where engineering meets motion,",
+  microSub: "for your consideration.",
+  badgeText: "yes, I built & animated this :)",
+  image: "/images/beyond-spotlight.webp",
+  description: "I don't believe in static mockups handed over a wall. Every interaction here is prototyped with code-intent: spring dampening values, accessible contrast, semantic DOM trees, and tactile sound design working together.",
+  skillsGroup: [
+    { name: "Frontend & Motion", items: ["React.js", "TypeScript", "Tailwind CSS", "Framer Motion", "GSAP / Canvas", "Figma Auto-Layout & Prototyping"] },
+    { name: "Backend & Systems", items: ["Node.js", "Express", "RESTful APIs", "MongoDB", "FastAPI / Python", "JWT & Role-Based Auth"] },
+    { name: "AI & Data", items: ["Scikit-Learn", "Machine Learning Pipelines", "Data Preprocessing", "Healthcare Predictive UX"] },
+    { name: "Foundations", items: ["Java", "C / C++", "Data Structures & Algorithms", "Git / GitHub", "Vercel / Cloudflare"] }
+  ]
+};
